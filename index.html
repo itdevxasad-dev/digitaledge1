@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Edge - IT Programming</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="icon" href="./DIgital Edge (1).png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </head>
+  <body>
+    
+    <header class="bg-white">
+      <div class="container">
+        <div class="rowHeader">
+          <img width="150px" src="./DIgital Edge (1).png" alt="" />
+          <ul class="flex items-center gap-[10px]">
+            <li><a class="aa" href="./index.html">Bosh Sahifa</a></li>
+            <li><a class="aa" href="./xizmatlar.html">Xizmatlar</a></li>
+            <li><a class="aa" href="./Biz.html">Biz Haqimizda</a></li>
+            <li><a class="aa" href="./portfolio.html">Portfolio</a></li>
+            <li><a class="aa" href="./aloqa.html">Aloqa</a></li>
+          </ul>
+          <select id="languageSelect" >
+            <option value="uz">Uz</option>
+            <option value="ru">Rus</option>
+            <option value="en">Eng</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="firstMain">
+       <div class="container">
+         <div id="particles-js"></div>
+        <div class="content">
+          <h1>Digital-Edge<br />IT Programming</h1>
+          <button>Bog'lanish Uchun!</button>
+          <div class="badges">
+            <div class="az"><h1>Har Hil Kompaniyalarga Xizmat Ko'rsatashiga Tayyormiz</h1></div>
+            <div class="aas">
+              <h2><a class="ss" href="">Web-Saytlar</a></h2>
+              <h2><a class="ss" href="">Web-Ilovalar</a></h2>
+            </div>
+          </div>
+        </div>
+       </div>
+      </section> 
+      <section>
+        <div class="container">
+          <div class="secondMain">
+           <div class="left1">
+             <button
+              class="btn active"
+              onclick="showText('Biz zamonaviy web-saytlar yaratamiz! Digital Edge — biznesingiz uchun professional, tezkor va mobil qurilmalarga mos web-saytlar ishlab chiqaruvchi kompaniya.')"
+            >
+              Web - Sayt
+            </button>
+
+            <button
+              class="btn active"
+              onclick="showText('Digital Edge — biznesingiz jarayonlarini avtomatlashtirish va mijozlaringizga qulay xizmat ko‘rsatish uchun zamonaviy web-ilovalar ishlab chiqaradi.')"
+            >
+              Web-Ilovalar
+            </button>
+
+            <button
+              class="btn"
+              onclick="showText('Biz foydali va aqlli Telegram-botlar yaratamiz! Digital Edge — biznesingiz va mijozlaringiz o‘rtasida tezkor aloqa o‘rnatish uchun funksional, xavfsiz va qulay Telegram-botlar ishlab chiqadi.')"
+            >
+              Telegram Bot
+            </button>
+
+            <div id="output"></div>
+          </div>
+        <div class="wrap">
+  <canvas id="c"></canvas>
+</div>
+        </div>
+      </section>
+    </main>
+<footer>
+  <div class="footer-container">
+    <!-- 1-ustun -->
+    <div class="footer-column">
+      <img src="./DIgital Edge (1).png" alt="Logo" style="width:100px;">
+      <p>Мы создаём Digital-Edge, которые формируют бренд, растят бизнес и влюбляют в продукт.</p>
+      <div class="social-icons">
+        <a   href="https://t.me/torovasad" target="_blank">
+          <img width="35px" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram">
+        </a>
+        <a href="https://instagram.com" target="_blank">
+          <img width="35px" src="./Instagram_logo_2022.svg-removebg-preview.png" alt="Instagram">
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Yo'nalish</h3>
+      <p><a href="#">Portfolio</a></p>
+      <p><a href="#">Biz Haqimizda</a></p>
+      <p><a href="#">Контакты</a></p>
+    </div>
+
+    <div class="footer-column">
+      <h3>  Xizmatlar</h3>
+      <p><a href="#">Web-site</a></p>
+      <p><a href="#">Web Ilovalar</a></p>
+      <p><a href="#">Telegram botlar</a></p>
+    </div>
+   
+    <div class="footer-column">
+      <h3>Kontakt</h3>
+      <p>+998 93 857 33 11</p>
+      <p><a href="mailto:info@DigitalEdge.uz">info@DigitalEdge.uz</a></p>
+      <button class="contact-button" data-translate="contact">Bog'lanish Uchun</button>
+    </div>
+  </div>
+
+
+  <div class="footer-bottom">
+    © 2025 ООО Digital-Edge. Все права защищены.
+  </div>
+</footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
